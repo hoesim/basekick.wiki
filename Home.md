@@ -14,7 +14,7 @@ Current Solution
 
 Using CSS transforms we can translate the text back onto the baseline where it should be.
 
-The goal is for everything to be scalable. If the font-size is changed or a new level in your typographic hierarchy introduced, it would be great not to have to recalculate the descender height every time.
+The goal is for everything to be scalable. If the font-size is changed or a new level in your typographic hierarchy introduced, it would be great not to have to recalculate the descender height every time. 
 
 Usage
 
