@@ -6,7 +6,7 @@ An experimental mixin for realigning your typographic elements with proper graph
 
 Background
 
-In CSS, the text in a given element will sit centred within its own line-height. In the design world the line height is measured from the baseline of the text. As a result our UIs often deviate from the designers intentions, requiring a heap of pixel-nudging to get things to line up again.
+In CSS, the text in a given element will sit centred within its own line-height. In the design world the line height is measured from the baseline of the text. As a result our UIs often deviate from the designers intentions, requiring a heap of pixel-nudging to get things to line up again. [Find out the Next Generation of Smart Home Camera](https://nexcraft.co/smart-home-camera-360-degreevr-panorama-camera-hd-wifi-ip-camera-home-security-surveillance-system/)
 
 If you want to know more about the how or why, here is a link to a presentation a gave at MelbCSS about the problem this has solved for our teams — Teaching CSS to talk like a designer
 
